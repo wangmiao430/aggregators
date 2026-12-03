@@ -1,0 +1,6 @@
+pyspark
+spark-testing-base
+pytest
+numpy
+mypy
+black
